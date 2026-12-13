@@ -1,0 +1,73 @@
+steps:
+  # Ruff via uv (same version as uv.lock / pre-commit — not `pip install ruff` latest).
+  - name: 'ghcr.io/astral-sh/uv:python3.11-bookworm-slim'
+    id: 'lint-ruff'
+    entrypoint: 'uv'
+    args: ['run', '--group', 'dev', 'ruff', 'check', 'app/', 'tests/']
+    waitFor: ['-']
+
+  - name: 'ghcr.io/astral-sh/uv:python3.11-bookworm-slim'
+    id: 'format-check-ruff'
+    entrypoint: 'uv'
+    args: ['run', '--group', 'dev', 'ruff', 'format', '--check', 'app/', 'tests/']
+    waitFor: ['-']
+
+  # Fail the build if any secret-looking string is committed.
+  - name: 'zricethezav/gitleaks:v8.21.2'
+    id: 'secrets-scan'
+    args: ['detect', '--source=.', '--no-banner', '--redact']
+    waitFor: ['-']
+
+  # Fresh container: uv sync again (Cloud Build steps do not share venvs).
+  - name: 'ghcr.io/astral-sh/uv:python3.11-bookworm-slim'
+    id: 'run-unit-tests'
+    entrypoint: 'uv'
+    args: ['run', '--group', 'dev', 'pytest', 'tests/unit', '-v']
+    waitFor: ['lint-ruff', 'format-check-ruff', 'secrets-scan']
+
+  # Build Docker image
+  - name: 'gcr.io/cloud-builders/docker'
+    id: 'build-image'
+    args:
+      - 'build'
+      - '-t'
+      - 'eu.gcr.io/$PROJECT_ID/api-card-assistant:$SHORT_SHA'
+      - '-t'
+      - 'eu.gcr.io/$PROJECT_ID/api-card-assistant:latest'
+      - '.'
+    waitFor: ['run-unit-tests']
+
+  # Push to Container Registry
+  - name: 'gcr.io/cloud-builders/docker'
+    id: 'push-image'
+    args:
+      - 'push'
+      - '--all-tags'
+      - 'eu.gcr.io/$PROJECT_ID/api-card-assistant'
+    waitFor: ['build-image']
+
+  # Deploy to Cloud Run
+  - name: 'gcr.io/google.com/cloudsdktool/cloud-sdk'
+    id: 'deploy-cloudrun'
+    entrypoint: gcloud
+    args:
+      - 'run'
+      - 'deploy'
+      - 'api-card-assistant'
+      - '--image=eu.gcr.io/$PROJECT_ID/api-card-assistant:$SHORT_SHA'
+      - '--region=europe-west4'
+      - '--service-account=api-card-assistant@$PROJECT_ID.iam.gserviceaccount.com'
+      - '--memory=1Gi'
+      - '--timeout=300'
+      - '--port=5000'
+      - '--min-instances=0'
+      - '--max-instances=3'
+      - '--allow-unauthenticated'
+    waitFor: ['push-image']
+
+options:
+  logging: CLOUD_LOGGING_ONLY
+
+images:
+  - 'eu.gcr.io/$PROJECT_ID/api-card-assistant:$SHORT_SHA'
+  - 'eu.gcr.io/$PROJECT_ID/api-card-assistant:latest'

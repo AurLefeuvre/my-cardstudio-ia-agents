@@ -1,0 +1,75 @@
+[project]
+name = "api-card-assistant"
+version = "0.1.0"
+description = ""
+readme = "README.md"
+requires-python = ">=3.10,<4.0"
+authors = [{ name = "alefeuvre", email = "aur.lefeuvre@gmail.com" }]
+dependencies = [
+    "fastapi>=0.129.2,<0.130.0",
+    "google-cloud==0.34.0",
+    "google-cloud-storage>=3.0.0,<4.0.0",
+    "google-cloud-secret-manager>=2.16.4,<3.0.0",
+    "google-cloud-logging>=3.8.0,<4.0.0",
+    "uvicorn>=0.35.0,<0.36.0",
+    "python-dotenv>=1.1.1,<2.0.0",
+    "google-adk>=1.25.1,<2.0.0",
+    "opentelemetry-api>=1.37.0,<2.0.0",
+    "opentelemetry-sdk>=1.37.0,<2.0.0",
+    "opentelemetry-instrumentation-google-genai>=0.4b0",
+    "setuptools>=80.9.0,<81.0.0",
+    "opentelemetry-exporter-gcp-trace>=1.10.0,<2.0.0",
+    "rouge-score>=0.1.2,<0.2.0",
+    "pillow>=12.0.0,<13.0.0",
+    "pydantic-settings>=2.6.0,<3.0.0",
+]
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.2,<9.0.0",
+    "pytest-asyncio>=1.2.0,<2.0.0",
+    "pytest-cov>=7.1.0,<8.0.0",
+    "ruff>=0.11.0,<0.12.0",
+    "pre-commit>=4.0.0,<5.0.0",
+    "google-cloud-aiplatform[evaluation]>=1.165.1,<2.0.0",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "strict"
+pythonpath = ["."]
+# Default: run only unit tests (no API key required, fully isolated)
+# To run integration tests: pytest tests/integration/ -v
+testpaths = ["tests/unit"]
+markers = [
+    "integration: marks tests that require GEMINI_API_KEY and real images",
+]
+addopts = "--cov=app --cov-report=term-missing"
+
+[tool.coverage.run]
+source = ["app"]
+omit = [
+    "app/source_processing/**",  # offline batch scripts, not application code
+    "app/main.py",              # FastAPI entrypoint + ADK runner — integration tests only
+]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false
+fail_under = 80
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+ignore = [
+    "E501",   # line too long — handled case-by-case
+    "UP007",  # use X | Y for union types — not compatible with Python 3.10 at runtime in some contexts
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app"]

@@ -1,0 +1,3530 @@
+{
+  "Abysses": {
+    "name": "Abysses",
+    "path": "/card-resources/templates/Abysses.png",
+    "description": "A dark fantasy template with a deep blue and cyan color scheme. The frame features glowing bioluminescent coral, intertwining magical roots, and embedded blue crystal gemstones, evoking an aquatic or mystical subterranean atmosphere.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_2",
+        "bow_2"
+      ],
+      "defense": [
+        "shield_4",
+        "shield_3"
+      ],
+      "health": [
+        "potion_4",
+        "heart_1"
+      ],
+      "victory": [
+        "gold_coin_2",
+        "diamond_1"
+      ],
+      "resource": [
+        "bubble_1",
+        "water_1",
+        "stone_1",
+        "potion_1",
+        "leaf_1",
+        "gold_1",
+        "broke_1"
+      ],
+      "energy": [
+        "bubble_1",
+        "flame_2"
+      ],
+      "family": [
+        "sword_1",
+        "shield_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_4",
+        "leaf_1"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "dark",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Book 1": {
+    "name": "Book 1",
+    "path": "/card-resources/templates/Book 1.png",
+    "description": "An ancient scroll aesthetic featuring textured gold borders with deep green trim. The main description area resembles cracked stone or concrete, suggesting a fantasy or historical theme.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_1",
+        "bow_2"
+      ],
+      "defense": [
+        "shield_2",
+        "helmet_1"
+      ],
+      "health": [
+        "heart_1",
+        "potion_4"
+      ],
+      "victory": [
+        "gold_coin_2",
+        "bronze_coin_2"
+      ],
+      "resource": [
+        "gold_1",
+        "stone_1",
+        "wood_1",
+        "argile_1",
+        "bronze_coin_1",
+        "silver_coin_3",
+        "diamond_1"
+      ],
+      "energy": [
+        "flame_1",
+        "flame_2"
+      ],
+      "family": [
+        "wax_seal_1",
+        "war_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_2",
+        "leaf_1"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Book 2": {
+    "name": "Book 2",
+    "path": "/card-resources/templates/Book 2.png",
+    "description": "A high fantasy card template featuring ornate, polished gold frames with glowing arcane runes and star motifs against a dark background. The aesthetic is luxurious, magical, and ancient.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_2",
+        "sword_1"
+      ],
+      "defense": [
+        "shield_2",
+        "shield_4"
+      ],
+      "health": [
+        "potion_4",
+        "heart_1"
+      ],
+      "victory": [
+        "gold_coin_2",
+        "sword_1"
+      ],
+      "resource": [
+        "gold_coin_2",
+        "broke_1",
+        "stone_1",
+        "potion_4",
+        "gold_1",
+        "metal_1",
+        "wood_1"
+      ],
+      "energy": [
+        "flame_2",
+        "flash_1"
+      ],
+      "family": [
+        "helmet_1",
+        "war_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_4",
+        "potion_2"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "dark",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Book 3": {
+    "name": "Book 3",
+    "path": "/card-resources/templates/Book 3.png",
+    "description": "A high fantasy template featuring ornate gold filigree corners and borders resembling aged, torn parchment. The color palette is rich in browns, creams, and gold, suggesting ancient magical scrolls.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_1",
+        "bow_2"
+      ],
+      "defense": [
+        "shield_2",
+        "helmet_1"
+      ],
+      "health": [
+        "potion_4",
+        "heart_1"
+      ],
+      "victory": [
+        "gold_coin_2",
+        "gold_coin_5"
+      ],
+      "resource": [
+        "gold_coin_2",
+        "silver_coin_3",
+        "bronze_coin_2",
+        "wood_1",
+        "stone_1",
+        "potion_1",
+        "gold_1"
+      ],
+      "energy": [
+        "stone_1",
+        "flame_2"
+      ],
+      "family": [
+        "wax_seal_1",
+        "war_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_2",
+        "leaf_1"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Book 4": {
+    "name": "Book 4",
+    "path": "/card-resources/templates/Book 4.png",
+    "description": "High fantasy template with ornate glowing golden runic borders on a dark background. The text areas resemble aged, textured parchment, suggesting ancient magical scrolls or artifacts.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_2",
+        "sword_1"
+      ],
+      "defense": [
+        "shield_4",
+        "donjon_1"
+      ],
+      "health": [
+        "potion_4",
+        "heart_1"
+      ],
+      "victory": [
+        "gold_coin_2",
+        "silver_coin_3"
+      ],
+      "resource": [
+        "gold_1",
+        "factory_2",
+        "bronze_coin_2",
+        "gold_coin_2",
+        "silver_coin_3",
+        "stone_1",
+        "potion_4"
+      ],
+      "energy": [
+        "flame_2",
+        "flash_1"
+      ],
+      "family": [
+        "wax_seal_1",
+        "shield_2"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_4",
+        "potion_2"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Book 5": {
+    "name": "Book 5",
+    "path": "/card-resources/templates/Book 5.png",
+    "description": "An ornate, ancient Greek-inspired fantasy template with golden architectural frames, meander patterns, and glowing accents against a cracked stone background. It evokes a mythological or divine setting.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_1",
+        "sword_2"
+      ],
+      "defense": [
+        "shield_2",
+        "helmet_1"
+      ],
+      "health": [
+        "potion_4",
+        "heart_1"
+      ],
+      "victory": [
+        "gold_coin_2",
+        "gold_coin_5"
+      ],
+      "resource": [
+        "gold_1",
+        "stone_1",
+        "bronze_coin_2",
+        "gold_coin_2",
+        "broke_1",
+        "silver_coin_3",
+        "potion_1"
+      ],
+      "energy": [
+        "flame_1",
+        "flame_2"
+      ],
+      "family": [
+        "war_1",
+        "helmet_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_4",
+        "potion_2"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Candy 1": {
+    "name": "Candy 1",
+    "path": "/card-resources/templates/Candy 1.png",
+    "description": "A vibrant, cartoon fantasy template themed around candy and sweets. It features glowing neon borders, lollipops, candy canes, and swirling patterns in a sugary pink, purple, and blue color palette.",
+    "recommended_tokens": {
+      "attack": [
+        "bow_1",
+        "sword_1"
+      ],
+      "defense": [
+        "shield_1",
+        "shield_2"
+      ],
+      "health": [
+        "heart_1",
+        "potion_3"
+      ],
+      "victory": [
+        "gold_coin_1",
+        "diamond_1"
+      ],
+      "resource": [
+        "bubble_1",
+        "gold_1",
+        "potion_1",
+        "beer_1",
+        "wood_1",
+        "stone_1",
+        "leaf_1"
+      ],
+      "energy": [
+        "bubble_1",
+        "flame_2"
+      ],
+      "family": [
+        "leaf_1",
+        "war_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_1",
+        "potion_2"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "dark",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Candy 2": {
+    "name": "Candy 2",
+    "path": "/card-resources/templates/Candy 2.png",
+    "description": "A whimsical, cartoon fantasy template framed entirely by vibrant, glossy candies, lollipops, and sweets. The aesthetic is cheerful, sugary, and colorful, evoking a magical candy land universe with pink and purple tones.",
+    "recommended_tokens": {
+      "attack": [
+        "bow_1",
+        "sword_1"
+      ],
+      "defense": [
+        "shield_2",
+        "donjon_1"
+      ],
+      "health": [
+        "heart_1",
+        "potion_2"
+      ],
+      "victory": [
+        "diamond_1",
+        "color_coin_1"
+      ],
+      "resource": [
+        "bubble_1",
+        "gold_1",
+        "potion_1",
+        "water_1",
+        "leaf_1",
+        "stone_1",
+        "wood_1"
+      ],
+      "energy": [
+        "bubble_1",
+        "flash_1"
+      ],
+      "family": [
+        "wax_seal_1",
+        "shield_3"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_4",
+        "leaf_1"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Circus": {
+    "name": "Circus",
+    "path": "/card-resources/templates/Circus.png",
+    "description": "A glamorous, theatrical card template featuring red velvet curtains, ornate gold filigree, and glowing marquee lights, evoking a vintage cinema or stage performance atmosphere.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_1",
+        "bow_2"
+      ],
+      "defense": [
+        "shield_2",
+        "shield_3"
+      ],
+      "health": [
+        "heart_1",
+        "potion_2"
+      ],
+      "victory": [
+        "gold_coin_2",
+        "diamond_1"
+      ],
+      "resource": [
+        "gold_1",
+        "gold_coin_2",
+        "wine_1",
+        "diamond_1",
+        "bubble_1",
+        "beer_1",
+        "bronze_coin_2"
+      ],
+      "energy": [
+        "flame_2",
+        "flash_1"
+      ],
+      "family": [
+        "disco_ball_1",
+        "wax_seal_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_2",
+        "potion_4"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "dark",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Comics 1": {
+    "name": "Comics 1",
+    "path": "/card-resources/templates/Comics 1.png",
+    "description": "Retro comic book style with vibrant blue and yellow colors, bold outlines, halftone dot patterns, and dynamic action burst borders. It evokes a classic superhero or pop art aesthetic.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_1",
+        "bow_1"
+      ],
+      "defense": [
+        "shield_1",
+        "helmet_1"
+      ],
+      "health": [
+        "heart_1",
+        "potion_3"
+      ],
+      "victory": [
+        "gold_coin_1",
+        "diamond_1"
+      ],
+      "resource": [
+        "wood_1",
+        "stone_1",
+        "water_1",
+        "leaf_1",
+        "argile_1",
+        "beer_1",
+        "planet_1"
+      ],
+      "energy": [
+        "flash_1",
+        "bubble_1"
+      ],
+      "family": [
+        "wax_seal_1",
+        "target_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_1",
+        "potion_2"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Comics 2": {
+    "name": "Comics 2",
+    "path": "/card-resources/templates/Comics 2.png",
+    "description": "Comic book aesthetic with bold black outlines, halftone dot patterns in the borders, and jagged, energetic frames. The color palette is high-contrast yellow and cyan, suggesting a vibrant, action-packed superhero or pop-art universe.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_1",
+        "target_1"
+      ],
+      "defense": [
+        "shield_1",
+        "wax_seal_1"
+      ],
+      "health": [
+        "heart_1",
+        "potion_3"
+      ],
+      "victory": [
+        "gold_coin_1",
+        "diamond_1"
+      ],
+      "resource": [
+        "flash_1",
+        "water_1",
+        "leaf_1",
+        "stone_1",
+        "wood_1",
+        "gold_coin_1",
+        "bubble_1"
+      ],
+      "energy": [
+        "flash_1",
+        "flame_1"
+      ],
+      "family": [
+        "war_1",
+        "wax_seal_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_1",
+        "leaf_1"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Cyberpunk 1": {
+    "name": "Cyberpunk 1",
+    "path": "/card-resources/templates/Cyberpunk 1.png",
+    "description": "A futuristic, cyberpunk card template defined by glowing neon borders in pink and cyan against a dark background. The aesthetic is high-tech, digital, and energetic, fitting a sci-fi universe.",
+    "recommended_tokens": {
+      "attack": [
+        "gun_1",
+        "sword_3"
+      ],
+      "defense": [
+        "silver_coin_2",
+        "space_coin_1"
+      ],
+      "health": [
+        "heart_1",
+        "flame_2"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "space_coin_3"
+      ],
+      "resource": [
+        "factory_1",
+        "flash_1",
+        "gold_coin_4",
+        "silver_coin_1",
+        "space_coin_2",
+        "spaceship_1",
+        "flame_1"
+      ],
+      "energy": [
+        "flash_1",
+        "silver_coin_2"
+      ],
+      "family": [
+        "spaceship_1",
+        "space_coin_3"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "heart_1",
+        "flash_1"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "dark",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Cyberpunk 2": {
+    "name": "Cyberpunk 2",
+    "path": "/card-resources/templates/Cyberpunk 2.png",
+    "description": "A futuristic Sci-Fi card template featuring dark circuit board patterns illuminated by glowing blue and cyan neon lines, suggesting a high-tech digital or cyberpunk universe.",
+    "recommended_tokens": {
+      "attack": [
+        "gun_1",
+        "sword_3"
+      ],
+      "defense": [
+        "silver_coin_2",
+        "space_coin_1"
+      ],
+      "health": [
+        "heart_1",
+        "flame_2"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "space_coin_3"
+      ],
+      "resource": [
+        "factory_1",
+        "metal_1",
+        "planet_1",
+        "spaceship_1",
+        "gold_coin_5",
+        "silver_coin_1",
+        "space_coin_2"
+      ],
+      "energy": [
+        "silver_coin_2",
+        "space_coin_4"
+      ],
+      "family": [
+        "spaceship_1",
+        "planet_2"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "bubble_1",
+        "flame_2"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Cyberpunk 3": {
+    "name": "Cyberpunk 3",
+    "path": "/card-resources/templates/Cyberpunk 3.png",
+    "description": "A futuristic sci-fi card template featuring glowing neon blue, purple, and cyan circuit patterns against a dark background, evoking a high-tech cyberpunk interface aesthetic.",
+    "recommended_tokens": {
+      "attack": [
+        "gun_1",
+        "sword_3"
+      ],
+      "defense": [
+        "silver_coin_2",
+        "space_coin_1"
+      ],
+      "health": [
+        "heart_1"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "spaceship_1"
+      ],
+      "resource": [
+        "factory_1",
+        "gold_coin_3",
+        "gold_coin_4",
+        "gold_coin_5",
+        "silver_coin_1",
+        "space_coin_3",
+        "spaceship_1"
+      ],
+      "energy": [
+        "silver_coin_2",
+        "space_coin_4"
+      ],
+      "family": [
+        "spaceship_1",
+        "space_coin_3"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_2",
+        "potion_3"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "dark",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Cyberpunk 4": {
+    "name": "Cyberpunk 4",
+    "path": "/card-resources/templates/Cyberpunk 4.png",
+    "description": "A futuristic sci-fi card template featuring glowing blue and purple circuit board patterns against a dark background. The aesthetic is cyberpunk and high-tech, with neon-like geometric lines defining the card's structure and zones.",
+    "recommended_tokens": {
+      "attack": [
+        "gun_1",
+        "sword_3"
+      ],
+      "defense": [
+        "silver_coin_2",
+        "space_coin_1"
+      ],
+      "health": [
+        "heart_1",
+        "flame_2"
+      ],
+      "victory": [
+        "spaceship_1",
+        "gold_coin_3"
+      ],
+      "resource": [
+        "factory_1",
+        "silver_coin_1",
+        "space_coin_3",
+        "gold_coin_4",
+        "planet_1",
+        "metal_1",
+        "gold_coin_5"
+      ],
+      "energy": [
+        "flash_1",
+        "space_coin_4"
+      ],
+      "family": [
+        "spaceship_1",
+        "space_coin_3"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "bubble_1",
+        "flame_2"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "dark",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Disco": {
+    "name": "Disco",
+    "path": "/card-resources/templates/Disco.png",
+    "description": "A futuristic, sci-fi card template featuring dark polished metal frames, geometric chrome facets, and glowing red and white lights. It has a sleek, high-tech aesthetic resembling a futuristic stage or interface.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_3",
+        "gun_1"
+      ],
+      "defense": [
+        "silver_coin_2",
+        "space_coin_1"
+      ],
+      "health": [
+        "heart_1",
+        "flame_2"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "space_coin_3"
+      ],
+      "resource": [
+        "factory_1",
+        "metal_1",
+        "planet_1",
+        "gold_coin_5",
+        "silver_coin_1",
+        "spaceship_1",
+        "space_coin_2"
+      ],
+      "energy": [
+        "silver_coin_2",
+        "space_coin_4"
+      ],
+      "family": [
+        "spaceship_1",
+        "space_coin_3"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "bubble_1",
+        "silver_coin_1"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "dark",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Dream 1": {
+    "name": "Dream 1",
+    "path": "/card-resources/templates/Dream 1.png",
+    "description": "A celestial fantasy template with an ornate, glowing silver frame set against pastel clouds and a starry night sky. The aesthetic is elegant, magical, and dreamy.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_2",
+        "bow_2"
+      ],
+      "defense": [
+        "shield_4",
+        "donjon_1"
+      ],
+      "health": [
+        "potion_4",
+        "heart_1"
+      ],
+      "victory": [
+        "gold_coin_2",
+        "silver_coin_3"
+      ],
+      "resource": [
+        "bubble_1",
+        "diamond_1",
+        "gold_1",
+        "stone_1",
+        "broke_1",
+        "potion_1",
+        "wood_1"
+      ],
+      "energy": [
+        "flame_2",
+        "flash_1"
+      ],
+      "family": [
+        "wax_seal_1",
+        "shield_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_2",
+        "leaf_1"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Futurist 1": {
+    "name": "Futurist 1",
+    "path": "/card-resources/templates/Futurist 1.png",
+    "description": "A sleek, futuristic sci-fi template featuring brushed metal paneling with glowing green energy accents and mechanical details. The aesthetic is high-tech and industrial, suitable for a space opera or cyberpunk setting.",
+    "recommended_tokens": {
+      "attack": [
+        "gun_1",
+        "sword_3"
+      ],
+      "defense": [
+        "silver_coin_2",
+        "space_coin_1"
+      ],
+      "health": [
+        "heart_1",
+        "potion_3"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "space_coin_3"
+      ],
+      "resource": [
+        "factory_1",
+        "silver_coin_1",
+        "spaceship_1",
+        "space_coin_2",
+        "gold_coin_4",
+        "gold_coin_5",
+        "bronze_coin_1"
+      ],
+      "energy": [
+        "flash_1",
+        "flame_2"
+      ],
+      "family": [
+        "target_1",
+        "war_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_3",
+        "heart_1"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Futurist 2": {
+    "name": "Futurist 2",
+    "path": "/card-resources/templates/Futurist 2.png",
+    "description": "A dark, futuristic sci-fi template featuring a metallic frame with glowing green neon accents, geometric circuitry patterns, and an industrial aesthetic suitable for a cyberpunk or space-themed game.",
+    "recommended_tokens": {
+      "attack": [
+        "gun_1",
+        "sword_3"
+      ],
+      "defense": [
+        "silver_coin_2",
+        "space_coin_1"
+      ],
+      "health": [
+        "heart_1",
+        "potion_3"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "spaceship_1"
+      ],
+      "resource": [
+        "factory_1",
+        "silver_coin_1",
+        "space_coin_3",
+        "gold_coin_4",
+        "gold_coin_5",
+        "planet_1",
+        "rocket_1"
+      ],
+      "energy": [
+        "flash_1",
+        "flame_2"
+      ],
+      "family": [
+        "spaceship_1",
+        "space_coin_3"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_3",
+        "heart_1"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "dark",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Futurist 3": {
+    "name": "Futurist 3",
+    "path": "/card-resources/templates/Futurist 3.png",
+    "description": "A futuristic sci-fi card template featuring glowing blue neon energy lines, metallic cybernetic borders, and geometric accents against a dark background with pink highlights. It evokes a high-tech, cyberpunk, or space-faring universe.",
+    "recommended_tokens": {
+      "attack": [
+        "gun_1",
+        "sword_3"
+      ],
+      "defense": [
+        "silver_coin_2",
+        "space_coin_1"
+      ],
+      "health": [
+        "heart_1",
+        "potion_3"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "spaceship_1"
+      ],
+      "resource": [
+        "factory_1",
+        "silver_coin_1",
+        "space_coin_3",
+        "gold_coin_4",
+        "gold_coin_5",
+        "planet_1",
+        "metal_1"
+      ],
+      "energy": [
+        "silver_coin_2",
+        "space_coin_4"
+      ],
+      "family": [
+        "spaceship_1",
+        "space_coin_3"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_3",
+        "heart_1"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Futurist 4": {
+    "name": "Futurist 4",
+    "path": "/card-resources/templates/Futurist 4.png",
+    "description": "A futuristic sci-fi card template with glowing neon accents in purple, orange, and blue. It features metallic, geometric borders and circuit patterns, suggesting a high-tech or cyberpunk universe.",
+    "recommended_tokens": {
+      "attack": [
+        "gun_1",
+        "sword_3"
+      ],
+      "defense": [
+        "silver_coin_2",
+        "space_coin_1"
+      ],
+      "health": [
+        "heart_1",
+        "silver_coin_1"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "space_coin_3"
+      ],
+      "resource": [
+        "factory_1",
+        "gold_coin_5",
+        "spaceship_1",
+        "space_coin_2",
+        "planet_1",
+        "planet_3",
+        "silver_coin_1"
+      ],
+      "energy": [
+        "silver_coin_2",
+        "space_coin_4"
+      ],
+      "family": [
+        "spaceship_1",
+        "space_coin_3"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "silver_coin_1",
+        "bubble_1"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Futurist 5": {
+    "name": "Futurist 5",
+    "path": "/card-resources/templates/Futurist 5.png",
+    "description": "A futuristic, industrial sci-fi template featuring dark metal plating, bolted panels, and prominent glowing green energy conduits along the borders and corners. The aesthetic is mechanical, rugged, and high-tech.",
+    "recommended_tokens": {
+      "attack": [
+        "gun_1",
+        "sword_3"
+      ],
+      "defense": [
+        "silver_coin_2",
+        "space_coin_1"
+      ],
+      "health": [
+        "heart_1",
+        "flame_2"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "space_coin_3"
+      ],
+      "resource": [
+        "factory_1",
+        "metal_1",
+        "spaceship_1",
+        "silver_coin_1",
+        "space_coin_2",
+        "planet_1",
+        "gold_coin_4"
+      ],
+      "energy": [
+        "space_coin_4",
+        "flash_1"
+      ],
+      "family": [
+        "spaceship_1",
+        "war_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "bubble_1",
+        "potion_3"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "dark",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Futurist 6": {
+    "name": "Futurist 6",
+    "path": "/card-resources/templates/Futurist 6.png",
+    "description": "A dark, futuristic sci-fi template featuring a heavy mechanical metal frame accented by glowing red neon lights and industrial details.",
+    "recommended_tokens": {
+      "attack": [
+        "gun_1",
+        "sword_3"
+      ],
+      "defense": [
+        "silver_coin_2",
+        "space_coin_1"
+      ],
+      "health": [
+        "heart_1",
+        "silver_coin_1"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "spaceship_1"
+      ],
+      "resource": [
+        "factory_1",
+        "gold_coin_5",
+        "space_coin_3",
+        "planet_1",
+        "metal_1",
+        "space_coin_2",
+        "planet_3"
+      ],
+      "energy": [
+        "silver_coin_2",
+        "space_coin_4"
+      ],
+      "family": [
+        "spaceship_1",
+        "space_coin_3"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_3",
+        "potion_2"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Galaxy": {
+    "name": "Galaxy",
+    "path": "/card-resources/templates/Galaxy.png",
+    "description": "An ornate, high-fantasy card template featuring intricate silver filigree against a deep emerald green and starry night background. It exudes a magical, celestial, and luxurious aesthetic with sparkling light effects.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_2",
+        "bow_2"
+      ],
+      "defense": [
+        "shield_3",
+        "shield_4"
+      ],
+      "health": [
+        "heart_1",
+        "potion_4"
+      ],
+      "victory": [
+        "gold_coin_2",
+        "diamond_1"
+      ],
+      "resource": [
+        "bubble_1",
+        "flame_2",
+        "leaf_1",
+        "gold_1",
+        "broke_1",
+        "stone_1",
+        "potion_1"
+      ],
+      "energy": [
+        "bubble_1",
+        "flame_2"
+      ],
+      "family": [
+        "planet_2",
+        "war_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_4",
+        "leaf_1"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Game 1": {
+    "name": "Game 1",
+    "path": "/card-resources/templates/Game 1.png",
+    "description": "A playful, colorful template framed with plastic building blocks, gears, and toy components. The aesthetic is toy-like and mechanical, suitable for a game about building or gadgets.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_1",
+        "target_1"
+      ],
+      "defense": [
+        "shield_1",
+        "wax_seal_1"
+      ],
+      "health": [
+        "heart_1",
+        "potion_3"
+      ],
+      "victory": [
+        "gold_coin_1",
+        "color_coin_1"
+      ],
+      "resource": [
+        "metal_1",
+        "wood_1",
+        "stone_1",
+        "argile_1",
+        "diamond_1",
+        "bronze_coin_1",
+        "gold_coin_1"
+      ],
+      "energy": [
+        "flash_1",
+        "bubble_1"
+      ],
+      "family": [
+        "planet_1",
+        "war_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_3",
+        "leaf_1"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Game 2": {
+    "name": "Game 2",
+    "path": "/card-resources/templates/Game 2.png",
+    "description": "A dark, futuristic sci-fi template with a metallic frame, glowing blue and orange accents, and a space-faring aesthetic.",
+    "recommended_tokens": {
+      "attack": [
+        "gun_1",
+        "sword_3"
+      ],
+      "defense": [
+        "silver_coin_2",
+        "space_coin_1"
+      ],
+      "health": [
+        "heart_1",
+        "potion_3"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "gold_coin_4"
+      ],
+      "resource": [
+        "factory_1",
+        "planet_1",
+        "planet_2",
+        "silver_coin_1",
+        "space_coin_3",
+        "gold_coin_5",
+        "planet_3"
+      ],
+      "energy": [
+        "flash_1",
+        "flame_2"
+      ],
+      "family": [
+        "spaceship_1",
+        "space_token_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_3",
+        "heart_1"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Game 3": {
+    "name": "Game 3",
+    "path": "/card-resources/templates/Game 3.png",
+    "description": "A retro-futuristic card template designed to look like a handheld gaming console, featuring glowing green neon borders against a cool grey and blue mechanical background. The aesthetic is sci-fi and digital.",
+    "recommended_tokens": {
+      "attack": [
+        "gun_1",
+        "sword_3"
+      ],
+      "defense": [
+        "silver_coin_2",
+        "space_coin_1"
+      ],
+      "health": [
+        "heart_1",
+        "disco_ball_color_1"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "space_coin_3"
+      ],
+      "resource": [
+        "factory_1",
+        "planet_1",
+        "spaceship_1",
+        "silver_coin_1",
+        "space_coin_2",
+        "gold_coin_5",
+        "planet_2"
+      ],
+      "energy": [
+        "flash_1",
+        "flame_1"
+      ],
+      "family": [
+        "target_1",
+        "war_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_3",
+        "leaf_1"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Game 4": {
+    "name": "Game 4",
+    "path": "/card-resources/templates/Game 4.png",
+    "description": "A futuristic, cyberpunk card template featuring glowing neon blue and pink circuit patterns against a dark background. The aesthetic is high-tech, digital, and energetic.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_3",
+        "gun_1"
+      ],
+      "defense": [
+        "space_coin_1",
+        "silver_coin_2"
+      ],
+      "health": [
+        "heart_1",
+        "bubble_1"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "spaceship_1"
+      ],
+      "resource": [
+        "factory_1",
+        "gold_coin_5",
+        "silver_coin_1",
+        "space_coin_2",
+        "space_coin_3",
+        "rocket_1",
+        "gold_coin_4"
+      ],
+      "energy": [
+        "space_coin_4",
+        "flash_1"
+      ],
+      "family": [
+        "space_coin_3",
+        "target_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_3",
+        "leaf_1"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "dark",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Game 5": {
+    "name": "Game 5",
+    "path": "/card-resources/templates/Game 5.png",
+    "description": "A futuristic, sci-fi template featuring glowing neon borders in blue, yellow, and purple. The frame is detailed with retro-futuristic mechanical components, circuits, and gadgets, suggesting a high-tech cyberpunk universe.",
+    "recommended_tokens": {
+      "attack": [
+        "gun_1",
+        "sword_3"
+      ],
+      "defense": [
+        "silver_coin_2",
+        "space_coin_1"
+      ],
+      "health": [
+        "heart_1"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "space_coin_3"
+      ],
+      "resource": [
+        "factory_1",
+        "gold_coin_5",
+        "silver_coin_1",
+        "space_coin_2",
+        "planet_1",
+        "metal_1",
+        "spaceship_1"
+      ],
+      "energy": [
+        "flash_1",
+        "silver_coin_2"
+      ],
+      "family": [
+        "spaceship_1",
+        "space_coin_3"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_3",
+        "heart_1"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "dark",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Geometric": {
+    "name": "Geometric",
+    "path": "/card-resources/templates/Geometric.png",
+    "description": "An ornate card template with geometric gold and black borders resembling arcane circuitry or ancient technology. It features bright content zones against a dark background and a glowing blue gem at the bottom, suggesting a techno-magical or sci-fi fantasy universe.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_3",
+        "sword_2"
+      ],
+      "defense": [
+        "space_coin_1",
+        "shield_4"
+      ],
+      "health": [
+        "heart_1",
+        "potion_4"
+      ],
+      "victory": [
+        "gold_coin_5",
+        "gold_coin_3"
+      ],
+      "resource": [
+        "space_coin_3",
+        "gold_coin_2",
+        "factory_1",
+        "metal_1",
+        "bubble_1",
+        "flame_2",
+        "stone_1"
+      ],
+      "energy": [
+        "flash_1",
+        "flame_2"
+      ],
+      "family": [
+        "spaceship_1",
+        "space_token_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_4",
+        "potion_2"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Guinguette 1": {
+    "name": "Guinguette 1",
+    "path": "/card-resources/templates/Guinguette 1.png",
+    "description": "A warm, magical fantasy template featuring a dark wooden frame decorated with glowing string lights and ivy. The text areas are ornate, parchment-style banners with golden borders, evoking a festive or theatrical atmosphere.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_2",
+        "bow_2"
+      ],
+      "defense": [
+        "shield_4",
+        "donjon_1"
+      ],
+      "health": [
+        "potion_4",
+        "heart_1"
+      ],
+      "victory": [
+        "gold_coin_2",
+        "diamond_1"
+      ],
+      "resource": [
+        "wood_1",
+        "stone_1",
+        "gold_1",
+        "wine_1",
+        "leaf_1",
+        "potion_1",
+        "beer_1"
+      ],
+      "energy": [
+        "flame_1",
+        "bubble_1"
+      ],
+      "family": [
+        "wax_seal_1",
+        "shield_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_2",
+        "leaf_1"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Guinguette 2": {
+    "name": "Guinguette 2",
+    "path": "/card-resources/templates/Guinguette 2.png",
+    "description": "A rich fantasy template framed with twisted wood, lush leaves, pink flowers, and glowing golden accents. The aesthetic is organic, magical, and druidic, suited for nature-themed games.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_2",
+        "bow_2"
+      ],
+      "defense": [
+        "shield_4",
+        "donjon_1"
+      ],
+      "health": [
+        "potion_4",
+        "leaf_1"
+      ],
+      "victory": [
+        "gold_coin_2",
+        "diamond_1"
+      ],
+      "resource": [
+        "wood_1",
+        "stone_1",
+        "water_1",
+        "gold_1",
+        "bubble_1",
+        "potion_1",
+        "leaf_1"
+      ],
+      "energy": [
+        "bubble_1",
+        "flame_2"
+      ],
+      "family": [
+        "wax_seal_1",
+        "shield_2"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_2",
+        "heart_1"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Guinguette 3": {
+    "name": "Guinguette 3",
+    "path": "/card-resources/templates/Guinguette 3.png",
+    "description": "A warm, festive template featuring a wooden frame adorned with glowing multicolored Christmas lights, greenery, and hanging red lanterns. The title and description areas are scroll-like, suggesting a cozy, traditional, or fantasy holiday setting.",
+    "recommended_tokens": {
+      "attack": [
+        "bow_2",
+        "sword_2"
+      ],
+      "defense": [
+        "shield_2",
+        "helmet_1"
+      ],
+      "health": [
+        "heart_1",
+        "potion_1"
+      ],
+      "victory": [
+        "gold_coin_2",
+        "diamond_1"
+      ],
+      "resource": [
+        "wood_1",
+        "gold_1",
+        "beer_1",
+        "wine_1",
+        "leaf_1",
+        "stone_1",
+        "flame_1"
+      ],
+      "energy": [
+        "flame_2",
+        "bubble_1"
+      ],
+      "family": [
+        "wax_seal_1",
+        "shield_3"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_2",
+        "potion_4"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Haunted 1": {
+    "name": "Haunted 1",
+    "path": "/card-resources/templates/Haunted 1.png",
+    "description": "Dark fantasy stone frame with cracked architecture and vibrant blue lightning energy. The aesthetic is ancient, powerful, and elemental, suggesting a storm or dungeon theme.",
+    "recommended_tokens": {
+      "attack": [
+        "flash_1",
+        "sword_2"
+      ],
+      "defense": [
+        "donjon_1",
+        "shield_4"
+      ],
+      "health": [
+        "potion_4",
+        "heart_1"
+      ],
+      "victory": [
+        "gold_coin_2",
+        "sword_1"
+      ],
+      "resource": [
+        "broke_1",
+        "stone_1",
+        "flame_2",
+        "gold_coin_2",
+        "war_1",
+        "flame_1",
+        "potion_4"
+      ],
+      "energy": [
+        "flash_1",
+        "flame_2"
+      ],
+      "family": [
+        "war_1",
+        "helmet_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_4",
+        "heart_1"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "dark",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Haunted 2": {
+    "name": "Haunted 2",
+    "path": "/card-resources/templates/Haunted 2.png",
+    "description": "A dark fantasy card template with a gothic aesthetic. It features cracked dark stone, ornate metalwork, glowing blue electrical magic, and a prominent skull emblem at the bottom, suggesting themes of death, necromancy, or dark power.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_2",
+        "sword_3"
+      ],
+      "defense": [
+        "shield_3",
+        "shield_4"
+      ],
+      "health": [
+        "potion_4",
+        "heart_1"
+      ],
+      "victory": [
+        "gold_coin_5",
+        "gold_coin_2"
+      ],
+      "resource": [
+        "stone_1",
+        "metal_1",
+        "flame_2",
+        "factory_2",
+        "broke_1",
+        "bronze_coin_2",
+        "argile_1"
+      ],
+      "energy": [
+        "flash_1",
+        "flame_2"
+      ],
+      "family": [
+        "war_1",
+        "stone_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_4",
+        "heart_1"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "dark",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Haunted 3": {
+    "name": "Haunted 3",
+    "path": "/card-resources/templates/Haunted 3.png",
+    "description": "A dark, futuristic sci-fi template featuring a metallic frame accented with glowing purple and green neon circuits and stylized alien motifs in the corners. It evokes a cyberpunk or advanced technology universe.",
+    "recommended_tokens": {
+      "attack": [
+        "gun_1",
+        "sword_3"
+      ],
+      "defense": [
+        "silver_coin_2",
+        "space_coin_1"
+      ],
+      "health": [
+        "heart_1"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "space_coin_3"
+      ],
+      "resource": [
+        "factory_1",
+        "gold_coin_5",
+        "silver_coin_1",
+        "space_coin_2",
+        "spaceship_1",
+        "planet_1",
+        "planet_3"
+      ],
+      "energy": [
+        "flash_1",
+        "flame_2"
+      ],
+      "family": [
+        "spaceship_1",
+        "war_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_3",
+        "potion_2"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Heros 1": {
+    "name": "Heros 1",
+    "path": "/card-resources/templates/Heros 1.png",
+    "description": "A futuristic sci-fi card template featuring glowing blue and red neon circuit patterns against a dark background. The aesthetic is cybernetic, high-tech, and digital.",
+    "recommended_tokens": {
+      "attack": [
+        "gun_1",
+        "sword_3"
+      ],
+      "defense": [
+        "silver_coin_2",
+        "space_coin_1"
+      ],
+      "health": [
+        "heart_1",
+        "flame_2"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "spaceship_1"
+      ],
+      "resource": [
+        "factory_1",
+        "gold_coin_5",
+        "silver_coin_1",
+        "space_coin_3",
+        "space_coin_4",
+        "planet_1",
+        "flash_1"
+      ],
+      "energy": [
+        "flash_1",
+        "silver_coin_2"
+      ],
+      "family": [
+        "spaceship_1",
+        "space_coin_3"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_3",
+        "bubble_1"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "dark",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Heros 2": {
+    "name": "Heros 2",
+    "path": "/card-resources/templates/Heros 2.png",
+    "description": "A futuristic sci-fi card template featuring glowing red and blue neon circuit patterns against a dark space background. It has geometric tech borders and light grey content zones, suggesting high technology, cyberspace, or space exploration themes.",
+    "recommended_tokens": {
+      "attack": [
+        "gun_1",
+        "sword_3"
+      ],
+      "defense": [
+        "silver_coin_2",
+        "space_coin_1"
+      ],
+      "health": [
+        "heart_1",
+        "potion_3"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "space_coin_3"
+      ],
+      "resource": [
+        "factory_1",
+        "planet_1",
+        "gold_coin_5",
+        "silver_coin_1",
+        "space_coin_2",
+        "metal_1",
+        "planet_2"
+      ],
+      "energy": [
+        "silver_coin_2",
+        "space_coin_4"
+      ],
+      "family": [
+        "spaceship_1",
+        "space_coin_3"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_3",
+        "heart_1"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Heros 3": {
+    "name": "Heros 3",
+    "path": "/card-resources/templates/Heros 3.png",
+    "description": "A high-tech sci-fi template featuring dark metallic borders, glowing orange energy conduits, blue circuit patterns, and lightning bolt motifs. The aesthetic is futuristic, energetic, and advanced.",
+    "recommended_tokens": {
+      "attack": [
+        "gun_1",
+        "sword_3"
+      ],
+      "defense": [
+        "silver_coin_2",
+        "space_coin_1"
+      ],
+      "health": [
+        "heart_1",
+        "flame_2"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "space_coin_3"
+      ],
+      "resource": [
+        "factory_1",
+        "gold_coin_5",
+        "silver_coin_1",
+        "space_coin_2",
+        "spaceship_1",
+        "planet_1",
+        "planet_3"
+      ],
+      "energy": [
+        "flash_1",
+        "flame_1"
+      ],
+      "family": [
+        "spaceship_1",
+        "target_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "bubble_1",
+        "flame_2"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "dark",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Heros 4": {
+    "name": "Heros 4",
+    "path": "/card-resources/templates/Heros 4.png",
+    "description": "A futuristic sci-fi card template featuring dark metallic borders accented with glowing orange energy conduits and lightning motifs. The aesthetic is high-tech, energetic, and sleek.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_3",
+        "gun_1"
+      ],
+      "defense": [
+        "space_coin_1",
+        "silver_coin_2"
+      ],
+      "health": [
+        "heart_1",
+        "flame_2"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "space_coin_3"
+      ],
+      "resource": [
+        "factory_1",
+        "metal_1",
+        "gold_coin_4",
+        "silver_coin_1",
+        "space_coin_2",
+        "spaceship_1",
+        "planet_1"
+      ],
+      "energy": [
+        "flash_1",
+        "flame_2"
+      ],
+      "family": [
+        "space_coin_3",
+        "war_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "bubble_1",
+        "potion_3"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Heros 5": {
+    "name": "Heros 5",
+    "path": "/card-resources/templates/Heros 5.png",
+    "description": "A sleek, futuristic sci-fi card template featuring a black mechanical frame accented with glowing red and blue neon lights. The aesthetic is high-tech and technological.",
+    "recommended_tokens": {
+      "attack": [
+        "gun_1",
+        "sword_3"
+      ],
+      "defense": [
+        "silver_coin_2",
+        "space_coin_1"
+      ],
+      "health": [
+        "heart_1",
+        "silver_coin_1"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "gold_coin_4"
+      ],
+      "resource": [
+        "factory_1",
+        "spaceship_1",
+        "space_coin_3",
+        "space_coin_2",
+        "gold_coin_5",
+        "planet_1",
+        "silver_coin_1"
+      ],
+      "energy": [
+        "silver_coin_2",
+        "space_coin_4"
+      ],
+      "family": [
+        "spaceship_1",
+        "space_coin_3"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "heart_1",
+        "silver_coin_1"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Ice": {
+    "name": "Ice",
+    "path": "/card-resources/templates/Ice.png",
+    "description": "A fantasy card template with a dominant ice and crystal theme. The border is composed of sharp, faceted blue ice shards, creating a cold, magical aesthetic with glowing accents in the title and family bars.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_2",
+        "bow_2"
+      ],
+      "defense": [
+        "shield_3",
+        "shield_4"
+      ],
+      "health": [
+        "potion_4",
+        "heart_1"
+      ],
+      "victory": [
+        "diamond_1",
+        "gold_coin_2"
+      ],
+      "resource": [
+        "diamond_1",
+        "water_1",
+        "bubble_1",
+        "stone_1",
+        "gold_1",
+        "wood_1",
+        "potion_1"
+      ],
+      "energy": [
+        "bubble_1",
+        "flame_2"
+      ],
+      "family": [
+        "war_1",
+        "helmet_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_4",
+        "replay_2"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Love 1": {
+    "name": "Love 1",
+    "path": "/card-resources/templates/Love 1.png",
+    "description": "Ethereal fantasy template featuring pastel clouds, flowing ribbons, and sparkling gold accents. The aesthetic is dreamy, celestial, and magical, suited for divine or angelic themes with a soft color palette.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_2",
+        "bow_2"
+      ],
+      "defense": [
+        "shield_3",
+        "shield_2"
+      ],
+      "health": [
+        "potion_4",
+        "heart_1"
+      ],
+      "victory": [
+        "gold_coin_2",
+        "diamond_1"
+      ],
+      "resource": [
+        "bubble_1",
+        "diamond_1",
+        "gold_coin_2",
+        "potion_1",
+        "stone_1",
+        "flame_2",
+        "leaf_1"
+      ],
+      "energy": [
+        "bubble_1",
+        "flame_2"
+      ],
+      "family": [
+        "wax_seal_1",
+        "shield_2"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_4",
+        "replay_2"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Love 2": {
+    "name": "Love 2",
+    "path": "/card-resources/templates/Love 2.png",
+    "description": "Ethereal, dreamy aesthetic with soft pastel gradients of pink, blue, and purple. Elegant, clean frames adorned with flowing, organic floral line art and subtle glowing effects. The style is magical, light, and whimsical, suiting a fantasy setting focused on nature or magic.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_2",
+        "bow_2"
+      ],
+      "defense": [
+        "shield_3",
+        "shield_4"
+      ],
+      "health": [
+        "heart_1",
+        "potion_4"
+      ],
+      "victory": [
+        "diamond_1",
+        "gold_coin_2"
+      ],
+      "resource": [
+        "bubble_1",
+        "leaf_1",
+        "water_1",
+        "flame_2",
+        "stone_1",
+        "potion_1",
+        "gold_1"
+      ],
+      "energy": [
+        "flash_1",
+        "weather_4"
+      ],
+      "family": [
+        "wax_seal_1",
+        "shield_2"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_2",
+        "leaf_1"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Magma": {
+    "name": "Magma",
+    "path": "/card-resources/templates/Magma.png",
+    "description": "A dark fantasy template featuring jagged, dark metal frames heavily accented with glowing blue magical lightning against a dark, textured rock background. The aesthetic is powerful, mystical, and intense.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_2",
+        "sword_3"
+      ],
+      "defense": [
+        "shield_4",
+        "shield_2"
+      ],
+      "health": [
+        "heart_1",
+        "potion_4"
+      ],
+      "victory": [
+        "space_token_1",
+        "gold_coin_2"
+      ],
+      "resource": [
+        "flame_2",
+        "bubble_1",
+        "metal_1",
+        "stone_1",
+        "gold_1",
+        "potion_1",
+        "diamond_1"
+      ],
+      "energy": [
+        "flash_1",
+        "flame_1"
+      ],
+      "family": [
+        "war_1",
+        "planet_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_2",
+        "potion_3"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "dark",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Manga 1": {
+    "name": "Manga 1",
+    "path": "/card-resources/templates/Manga 1.png",
+    "description": "A vibrant, cartoonish card template with bold outlines and energetic, colorful patterns including stars, swirls, and geometric shapes in pink, orange, blue, and purple. The aesthetic is playful, funky, and reminiscent of pop art or arcade graphics.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_1",
+        "target_1"
+      ],
+      "defense": [
+        "disco_ball_color_1",
+        "wax_seal_1"
+      ],
+      "health": [
+        "heart_1",
+        "potion_3"
+      ],
+      "victory": [
+        "disco_ball_1",
+        "color_coin_1"
+      ],
+      "resource": [
+        "bubble_1",
+        "diamond_1",
+        "flash_1",
+        "gold_1",
+        "weather_4",
+        "water_1",
+        "wood_1"
+      ],
+      "energy": [
+        "flash_1",
+        "flame_2"
+      ],
+      "family": [
+        "war_1",
+        "leaf_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_1",
+        "leaf_1"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Multicolor": {
+    "name": "Multicolor",
+    "path": "/card-resources/templates/Multicolor.png",
+    "description": "High fantasy aesthetic with ornate, glowing golden and neon borders in blue, green, and purple. The design feels magical, powerful, and premium, suitable for rare or epic cards in a magical setting.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_2",
+        "sword_1"
+      ],
+      "defense": [
+        "shield_4",
+        "shield_3"
+      ],
+      "health": [
+        "potion_4",
+        "heart_1"
+      ],
+      "victory": [
+        "gold_coin_2",
+        "gold_coin_5"
+      ],
+      "resource": [
+        "stone_1",
+        "broke_1",
+        "flame_2",
+        "bubble_1",
+        "gold_1",
+        "potion_1",
+        "wood_1"
+      ],
+      "energy": [
+        "flame_2",
+        "bubble_1"
+      ],
+      "family": [
+        "wax_seal_1",
+        "space_token_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_4",
+        "potion_2"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "dark",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Origami 1": {
+    "name": "Origami 1",
+    "path": "/card-resources/templates/Origami 1.png",
+    "description": "A textured, handcrafted aesthetic using torn layered paper and cardboard in muted earthy tones like blues, browns, and greys. The design features folded paper corners, suggesting a physical, tactile tabletop game or scrapbook universe.",
+    "recommended_tokens": {
+      "attack": [
+        "war_1",
+        "sword_1"
+      ],
+      "defense": [
+        "shield_1",
+        "helmet_1"
+      ],
+      "health": [
+        "heart_1",
+        "potion_3"
+      ],
+      "victory": [
+        "gold_coin_2",
+        "diamond_1"
+      ],
+      "resource": [
+        "wood_1",
+        "wood_2",
+        "stone_1",
+        "argile_1",
+        "bronze_coin_2",
+        "gold_coin_1",
+        "silver_coin_3"
+      ],
+      "energy": [
+        "flame_1",
+        "flash_1"
+      ],
+      "family": [
+        "wax_seal_1",
+        "target_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_1"
+      ],
+      "recovery": [
+        "leaf_1",
+        "potion_1"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Origami 2": {
+    "name": "Origami 2",
+    "path": "/card-resources/templates/Origami 2.png",
+    "description": "An elegant high fantasy template with a clean cream and white color scheme. It features geometric, faceted diamond-like accents at the corners and dividers, suggesting a noble, light magic, or pristine celestial setting.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_1",
+        "bow_2"
+      ],
+      "defense": [
+        "shield_4",
+        "disco_ball_color_1"
+      ],
+      "health": [
+        "heart_1",
+        "potion_4"
+      ],
+      "victory": [
+        "gold_coin_2",
+        "bronze_coin_2"
+      ],
+      "resource": [
+        "diamond_1",
+        "bubble_1",
+        "stone_1",
+        "flame_2",
+        "potion_3",
+        "gold_coin_1",
+        "leaf_1"
+      ],
+      "energy": [
+        "bubble_1",
+        "flame_2"
+      ],
+      "family": [
+        "wax_seal_1",
+        "shield_2"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_4",
+        "heart_1"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Origami 3": {
+    "name": "Origami 3",
+    "path": "/card-resources/templates/Origami 3.png",
+    "description": "Elegant, clean design featuring geometric, crystalline folded paper structures in soft pink, white, and pale lavender tones. The aesthetic is sophisticated and ethereal, suitable for high fantasy or refined sci-fi settings.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_2",
+        "bow_2"
+      ],
+      "defense": [
+        "shield_3",
+        "silver_coin_2"
+      ],
+      "health": [
+        "potion_4",
+        "heart_1"
+      ],
+      "victory": [
+        "gold_coin_5",
+        "gold_coin_2"
+      ],
+      "resource": [
+        "diamond_1",
+        "bubble_1",
+        "potion_4",
+        "metal_1",
+        "silver_coin_3",
+        "stone_1",
+        "gold_coin_1"
+      ],
+      "energy": [
+        "bubble_1",
+        "flame_2"
+      ],
+      "family": [
+        "wax_seal_1",
+        "shield_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_4",
+        "leaf_1"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Origami 4": {
+    "name": "Origami 4",
+    "path": "/card-resources/templates/Origami 4.png",
+    "description": "Fantasy aesthetic with textured parchment backgrounds and ornate, geometric folded-paper style borders in muted earth tones (green, red, gold) accented with gems. It feels handcrafted and ancient.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_2",
+        "bow_2"
+      ],
+      "defense": [
+        "shield_4",
+        "shield_2"
+      ],
+      "health": [
+        "potion_4",
+        "heart_1"
+      ],
+      "victory": [
+        "gold_coin_2",
+        "sword_1"
+      ],
+      "resource": [
+        "wood_1",
+        "stone_1",
+        "gold_1",
+        "leaf_1",
+        "water_1",
+        "bronze_coin_2",
+        "silver_coin_3"
+      ],
+      "energy": [
+        "stone_1",
+        "flame_2"
+      ],
+      "family": [
+        "wax_seal_1",
+        "shield_3"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_2",
+        "leaf_1"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Origami 5": {
+    "name": "Origami 5",
+    "path": "/card-resources/templates/Origami 5.png",
+    "description": "A clean, minimalist template with an elegant, origami-like geometric border design. The color palette is white and off-white with subtle pastel gradients, suggesting a pure, ethereal, or light fantasy aesthetic.",
+    "recommended_tokens": {
+      "attack": [
+        "target_1",
+        "sword_1"
+      ],
+      "defense": [
+        "shield_4",
+        "shield_2"
+      ],
+      "health": [
+        "heart_1",
+        "potion_4"
+      ],
+      "victory": [
+        "gold_coin_2",
+        "silver_coin_3"
+      ],
+      "resource": [
+        "flame_2",
+        "water_1",
+        "leaf_1",
+        "stone_1",
+        "gold_coin_2",
+        "silver_coin_3",
+        "bubble_1"
+      ],
+      "energy": [
+        "flame_2",
+        "flash_1"
+      ],
+      "family": [
+        "wax_seal_1",
+        "war_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_4",
+        "leaf_1"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Origami 6": {
+    "name": "Origami 6",
+    "path": "/card-resources/templates/Origami 6.png",
+    "description": "A tactile, scrapbook-style card template using layered, torn paper textures in muted earthy tones of terracotta, beige, and dark blue, accented with small gold stars. It has a handcrafted, whimsical feel.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_1",
+        "bow_1"
+      ],
+      "defense": [
+        "shield_1",
+        "helmet_1"
+      ],
+      "health": [
+        "heart_1",
+        "potion_3"
+      ],
+      "victory": [
+        "gold_coin_1",
+        "diamond_1"
+      ],
+      "resource": [
+        "wood_1",
+        "stone_1",
+        "leaf_1",
+        "water_1",
+        "gold_1",
+        "argile_1",
+        "bronze_coin_1"
+      ],
+      "energy": [
+        "bubble_1",
+        "flame_1"
+      ],
+      "family": [
+        "wax_seal_1",
+        "target_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_1",
+        "potion_2"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "dark",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Simple 1": {
+    "name": "Simple 1",
+    "path": "/card-resources/templates/Simple 1.png",
+    "description": "A clean, light fantasy template featuring a glowing blue arcane rune border and a small golden crystal icon in the middle band. The aesthetic is magical, ethereal, and bright.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_2",
+        "sword_1"
+      ],
+      "defense": [
+        "shield_3",
+        "shield_4"
+      ],
+      "health": [
+        "heart_1",
+        "potion_4"
+      ],
+      "victory": [
+        "gold_coin_2",
+        "diamond_1"
+      ],
+      "resource": [
+        "bubble_1",
+        "gold_1",
+        "potion_1",
+        "stone_1",
+        "wood_1",
+        "flame_2",
+        "bronze_coin_2"
+      ],
+      "energy": [
+        "flash_1",
+        "space_token_1"
+      ],
+      "family": [
+        "wax_seal_1",
+        "helmet_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_2",
+        "leaf_1"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Simple 2": {
+    "name": "Simple 2",
+    "path": "/card-resources/templates/Simple 2.png",
+    "description": "A minimalist, clean white card template defined by glowing bright blue digital borders. The aesthetic is futuristic, sci-fi, and resembles a holographic interface.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_3",
+        "flash_1"
+      ],
+      "defense": [
+        "space_coin_1",
+        "silver_coin_2"
+      ],
+      "health": [
+        "heart_1",
+        "flame_2"
+      ],
+      "victory": [
+        "space_coin_3",
+        "gold_coin_3"
+      ],
+      "resource": [
+        "spaceship_1",
+        "factory_1",
+        "silver_coin_1",
+        "space_coin_2",
+        "planet_1",
+        "planet_2",
+        "planet_3"
+      ],
+      "energy": [
+        "flame_2",
+        "bubble_1"
+      ],
+      "family": [
+        "space_token_1",
+        "war_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_3",
+        "bubble_1"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Simple 3": {
+    "name": "Simple 3",
+    "path": "/card-resources/templates/Simple 3.png",
+    "description": "A sleek, modern template with a sci-fi or high-tech aesthetic, featuring deep blue geometric banners framed by polished silver or chrome metallic borders.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_3",
+        "rocket_1"
+      ],
+      "defense": [
+        "silver_coin_2",
+        "space_coin_1"
+      ],
+      "health": [
+        "heart_1",
+        "potion_3"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "space_coin_3"
+      ],
+      "resource": [
+        "factory_1",
+        "silver_coin_1",
+        "space_coin_2",
+        "gold_coin_5",
+        "metal_1",
+        "diamond_1",
+        "planet_1"
+      ],
+      "energy": [
+        "flash_1",
+        "flame_2"
+      ],
+      "family": [
+        "spaceship_1",
+        "space_token_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_3",
+        "potion_4"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "dark",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Simple 4": {
+    "name": "Simple 4",
+    "path": "/card-resources/templates/Simple 4.png",
+    "description": "A modern, clean card template with a blue polygonal geometric pattern border and sleek white frames. The aesthetic is digital, futuristic, and minimalist.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_3",
+        "target_1"
+      ],
+      "defense": [
+        "space_coin_1",
+        "silver_coin_2"
+      ],
+      "health": [
+        "heart_1"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "spaceship_1"
+      ],
+      "resource": [
+        "factory_1",
+        "flash_1",
+        "planet_1",
+        "silver_coin_1",
+        "space_coin_3",
+        "flame_2",
+        "bronze_coin_1"
+      ],
+      "energy": [
+        "flash_1",
+        "space_coin_4"
+      ],
+      "family": [
+        "space_token_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_4",
+        "heart_1"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Street Art 1": {
+    "name": "Street Art 1",
+    "path": "/card-resources/templates/Street Art 1.png",
+    "description": "A vibrant, energetic template featuring neon paint splatters in pink, blue, and yellow against a dark, grungy background. The frames are glowing orange lines, evoking an urban graffiti or street art aesthetic.",
+    "recommended_tokens": {
+      "attack": [
+        "target_1",
+        "war_1"
+      ],
+      "defense": [
+        "disco_ball_color_1",
+        "shield_1"
+      ],
+      "health": [
+        "heart_1",
+        "potion_3"
+      ],
+      "victory": [
+        "color_coin_1",
+        "diamond_1"
+      ],
+      "resource": [
+        "flame_1",
+        "flash_1",
+        "bubble_1",
+        "gold_coin_1",
+        "stone_1",
+        "wood_1",
+        "beer_1"
+      ],
+      "energy": [
+        "flame_2",
+        "bubble_1"
+      ],
+      "family": [
+        "planet_1",
+        "leaf_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_1",
+        "potion_2"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Street Art 2": {
+    "name": "Street Art 2",
+    "path": "/card-resources/templates/Street Art 2.png",
+    "description": "A vibrant street art template with neon pink and blue borders, dripping paint splatters, and chaotic graffiti tags against a dark background. The aesthetic is urban, energetic, and rebellious.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_3",
+        "rocket_1"
+      ],
+      "defense": [
+        "silver_coin_2",
+        "space_coin_1"
+      ],
+      "health": [
+        "heart_1"
+      ],
+      "victory": [
+        "color_coin_1",
+        "gold_coin_1"
+      ],
+      "resource": [
+        "flash_1",
+        "factory_3",
+        "diamond_1",
+        "bubble_1",
+        "flame_1",
+        "metal_1",
+        "water_1"
+      ],
+      "energy": [
+        "flash_1",
+        "flame_2"
+      ],
+      "family": [
+        "war_1",
+        "wax_seal_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_3",
+        "leaf_1"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Street Art 3": {
+    "name": "Street Art 3",
+    "path": "/card-resources/templates/Street Art 3.png",
+    "description": "A dark, high-energy cyberpunk aesthetic featuring glowing neon orange frames against a black background splashed with vibrant pink, blue, and orange paint drips. It evokes a nightlife or futuristic urban vibe.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_3",
+        "target_1"
+      ],
+      "defense": [
+        "silver_coin_2",
+        "space_coin_1"
+      ],
+      "health": [
+        "heart_1",
+        "bubble_1"
+      ],
+      "victory": [
+        "space_coin_3",
+        "gold_coin_3"
+      ],
+      "resource": [
+        "flash_1",
+        "flame_2",
+        "factory_1",
+        "silver_coin_1",
+        "space_coin_2",
+        "gold_coin_4",
+        "disco_ball_1"
+      ],
+      "energy": [
+        "flame_1",
+        "bubble_1"
+      ],
+      "family": [
+        "spaceship_1",
+        "war_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_3",
+        "heart_1"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "dark",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Time": {
+    "name": "Time",
+    "path": "/card-resources/templates/Time.png",
+    "description": "A steampunk-themed card template characterized by ornate brass gears, pipes, and mechanical details framing a central art area against a metallic gold background. The aesthetic is industrial and Victorian sci-fi.",
+    "recommended_tokens": {
+      "attack": [
+        "gun_1",
+        "sword_3"
+      ],
+      "defense": [
+        "shield_4",
+        "silver_coin_2"
+      ],
+      "health": [
+        "heart_1",
+        "potion_4"
+      ],
+      "victory": [
+        "gold_coin_3",
+        "gold_coin_5"
+      ],
+      "resource": [
+        "factory_1",
+        "metal_1",
+        "silver_coin_1",
+        "gold_coin_1",
+        "bronze_coin_1",
+        "space_coin_4",
+        "stone_1"
+      ],
+      "energy": [
+        "flame_1",
+        "flash_1"
+      ],
+      "family": [
+        "helmet_1",
+        "spaceship_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_1",
+        "skip_1"
+      ],
+      "recovery": [
+        "potion_3",
+        "potion_1"
+      ]
+    },
+    "description_zone_brightness": "light",
+    "title_zone_brightness": "light",
+    "family_zone_brightness": "light",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  },
+  "Vulcain": {
+    "name": "Vulcain",
+    "path": "/card-resources/templates/Vulcain.png",
+    "description": "A dark fantasy card template featuring a frame of jagged obsidian rock glowing with molten lava, intertwined with vibrant green leaves. The aesthetic is primal, volcanic, and powerful.",
+    "recommended_tokens": {
+      "attack": [
+        "sword_2",
+        "flame_1"
+      ],
+      "defense": [
+        "shield_2",
+        "shield_4"
+      ],
+      "health": [
+        "heart_1",
+        "leaf_1"
+      ],
+      "victory": [
+        "gold_coin_2",
+        "stone_1"
+      ],
+      "resource": [
+        "wood_2",
+        "stone_1",
+        "flame_2",
+        "gold_1",
+        "leaf_1",
+        "potion_1",
+        "argile_1"
+      ],
+      "energy": [
+        "flame_2",
+        "potion_3"
+      ],
+      "family": [
+        "flame_1",
+        "leaf_1"
+      ],
+      "action": [
+        "add_1_1",
+        "add_2_1",
+        "add_3_1",
+        "add_4_1",
+        "add_5_1",
+        "replay_2",
+        "skip_2"
+      ],
+      "recovery": [
+        "potion_4",
+        "heart_1"
+      ]
+    },
+    "description_zone_brightness": "dark",
+    "title_zone_brightness": "dark",
+    "family_zone_brightness": "dark",
+    "is_possible_to_add_custom_element_in_description_zone": "true"
+  }
+}

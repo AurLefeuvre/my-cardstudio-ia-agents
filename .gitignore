@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+test_output
+face.png
+.ipynb_checkpoints
+app/.ipynb_checkpoints
+tests/results_image_analysis.pdf
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Environment variables
+.env
+.env.local
+.env.production
+*.env
+
+# Google Cloud
+service-account-key.json
+*.json
+!app/source_processing/data/compiled_template_configs.json
+!app/source_processing/data/custom_elements_positions.json
+!app/source_processing/data/elements_description.json
+!app/source_processing/data/elements_description_by_name.json
+!app/source_processing/data/template_description.json
+!requirements.json
+!routing_tests.evalset.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Testing
+.coverage
+.pytest_cache/
+.tox/
+htmlcov/
+
+# Docker
+.dockerignore
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+

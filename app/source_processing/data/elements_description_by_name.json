@@ -1,0 +1,1051 @@
+{
+  "bow_1": {
+    "image_path": "/card-resources/elements/Objects/bow_1.png",
+    "category": "Objects",
+    "style": "fantasy",
+    "description": "Represents a ranged attack or an item that grants ranged combat ability. Can be used to indicate damage output.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Attack",
+      "Action"
+    ]
+  },
+  "bow_2": {
+    "image_path": "/card-resources/elements/Objects/bow_2.png",
+    "category": "Objects",
+    "style": "fantasy",
+    "description": "Represents a ranged weapon. Can be used to increase attack power or deal damage. Equip this card to a character.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Attack"
+    ]
+  },
+  "donjon_1": {
+    "image_path": "/card-resources/elements/Objects/donjon_1.png",
+    "category": "Objects",
+    "style": "fantasy",
+    "description": "Represents a defensive structure or a stronghold. Could be used to increase defense points or provide a resource.",
+    "brightness": "light",
+    "need_overlay_text": false,
+    "possible_category_list": [
+      "Defense",
+      "Resource",
+      "Victory"
+    ]
+  },
+  "gun_1": {
+    "image_path": "/card-resources/elements/Objects/gun_1.png",
+    "category": "Objects",
+    "style": "sci-fi",
+    "description": "Represents a futuristic weapon. Can be used for an attack card or as an equipable item.",
+    "brightness": "dark",
+    "need_overlay_text": false,
+    "possible_category_list": [
+      "Attack",
+      "Resource"
+    ]
+  },
+  "helmet_1": {
+    "image_path": "/card-resources/elements/Objects/helmet_1.png",
+    "category": "Objects",
+    "style": "medieval",
+    "description": "Represents defense or a knight unit. Could be used for a defense card or a character card.",
+    "brightness": "dark",
+    "need_overlay_text": false,
+    "possible_category_list": [
+      "Defense",
+      "Resource"
+    ]
+  },
+  "pickaxe_1": {
+    "image_path": "/card-resources/elements/Objects/pickaxe_1.png",
+    "category": "Objects",
+    "style": "fantasy",
+    "description": "Used to gain resources or break obstacles. Could represent a tool card or an action to gather materials.",
+    "brightness": "light",
+    "need_overlay_text": false,
+    "possible_category_list": [
+      "Resource",
+      "Action"
+    ]
+  },
+  "rocket_1": {
+    "image_path": "/card-resources/elements/Objects/rocket_1.png",
+    "category": "Objects",
+    "style": "sci-fi",
+    "description": "Represents a boost, advancement, or a special launch action. Could signify progress towards victory or gaining resources.",
+    "brightness": "light",
+    "need_overlay_text": false,
+    "possible_category_list": [
+      "Victory",
+      "Resource",
+      "Energy",
+      "Action"
+    ]
+  },
+  "shovel_1": {
+    "image_path": "/card-resources/elements/Objects/shovel_1.png",
+    "category": "Objects",
+    "style": "casual",
+    "description": "Use to gain resources or discard cards from your deck.",
+    "brightness": "dark",
+    "need_overlay_text": false,
+    "possible_category_list": [
+      "Resource",
+      "Action"
+    ]
+  },
+  "spear_1": {
+    "image_path": "/card-resources/elements/Objects/spear_1.png",
+    "category": "Objects",
+    "style": "medieval",
+    "description": "Used on a card to represent an attack value or a weapon item. Grants offensive capabilities to a character.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Attack",
+      "Resource"
+    ]
+  },
+  "sword_1": {
+    "image_path": "/card-resources/elements/Tokens/sword_1.png",
+    "category": "Tokens",
+    "style": "fantasy",
+    "description": "This icon represents an attack value or a combat action. It can be used to indicate damage dealt or a power-up for a character.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Attack",
+      "Action",
+      "Resource"
+    ]
+  },
+  "sword_2": {
+    "image_path": "/card-resources/elements/Tokens/sword_2.png",
+    "category": "Tokens",
+    "style": "fantasy",
+    "description": "This glowing sword icon can represent an attack power, a weapon card, or a special ability in a card game.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Attack",
+      "Resource",
+      "Energy"
+    ]
+  },
+  "sword_3": {
+    "image_path": "/card-resources/elements/Objects/sword_3.png",
+    "category": "Objects",
+    "style": "sci-fi",
+    "description": "This card represents a powerful weapon that can be equipped to a character to increase their attack power. It could also be a resource card to craft advanced gear.",
+    "brightness": "dark",
+    "need_overlay_text": false,
+    "possible_category_list": [
+      "Attack",
+      "Resource"
+    ]
+  },
+  "target_1": {
+    "image_path": "/card-resources/elements/Objects/target_1.png",
+    "category": "Objects",
+    "style": "sci-fi",
+    "description": "Used to target an opponent or specific card for an attack or special ability.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Attack",
+      "Action"
+    ]
+  },
+  "war_1": {
+    "image_path": "/card-resources/elements/Objects/war_1.png",
+    "category": "Objects",
+    "style": "game icon",
+    "description": "Represents an attack action or combat phase in a card game. Can be used to indicate damage dealt or a battle card.",
+    "brightness": "light",
+    "need_overlay_text": false,
+    "possible_category_list": [
+      "Attack",
+      "Action"
+    ]
+  },
+  "argile_1": {
+    "image_path": "/card-resources/elements/Resources/argile_1.png",
+    "category": "Resources",
+    "style": "cartoon",
+    "description": "Represents building materials or resources for construction. Can be used to build structures or defenses.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource",
+      "Defense"
+    ]
+  },
+  "beer_1": {
+    "image_path": "/card-resources/elements/Resources/beer_1.png",
+    "category": "Resources",
+    "style": "Cartoon/Fantasy",
+    "description": "Represents a source of resources or goods. Can be used for resource generation or storage.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource"
+    ]
+  },
+  "bubble_1": {
+    "image_path": "/card-resources/elements/Resources/bubble_1.png",
+    "category": "Resources",
+    "style": "minimalist",
+    "description": "Represents a powerful energy source or a valuable resource token. Can be used for costs or gains.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource",
+      "Energy",
+      "Victory",
+      "Action"
+    ]
+  },
+  "diamond_1": {
+    "image_path": "/card-resources/elements/Resources/diamond_1.png",
+    "category": "Resources",
+    "style": "iconic",
+    "description": "Represents a valuable resource or currency in the game. Can be used for token cost or victory points.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Victory",
+      "Resource",
+      "Energy"
+    ]
+  },
+  "factory_1": {
+    "image_path": "/card-resources/elements/Resources/factory_1.png",
+    "category": "Resources",
+    "style": "sci-fi",
+    "description": "Represents a production facility or resource generation. Could be used for cards that produce resources, energy, or tokens over time.",
+    "brightness": "dark",
+    "need_overlay_text": false,
+    "possible_category_list": [
+      "Resource",
+      "Energy",
+      "Action"
+    ]
+  },
+  "factory_2": {
+    "image_path": "/card-resources/elements/Resources/factory_2.png",
+    "category": "Resources",
+    "style": "Fantasy",
+    "description": "Represents a building that generates resources or energy. Could be a production facility or a magical workshop.",
+    "brightness": "light",
+    "need_overlay_text": false,
+    "possible_category_list": [
+      "Resource",
+      "Energy"
+    ]
+  },
+  "factory_3": {
+    "image_path": "/card-resources/elements/Resources/factory_3.png",
+    "category": "Resources",
+    "style": "Industrial",
+    "description": "Represents resource generation or production. Could be a building card that provides resources each turn.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource",
+      "Energy"
+    ]
+  },
+  "flame_1": {
+    "image_path": "/card-resources/elements/Resources/flame_1.png",
+    "category": "Resources",
+    "style": "Abstract",
+    "description": "Represents a source of energy or a damage type. Could be a cost or an effect on a game card.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Attack",
+      "Resource",
+      "Energy",
+      "Action"
+    ]
+  },
+  "flame_2": {
+    "image_path": "/card-resources/elements/Resources/flame_2.png",
+    "category": "Resources",
+    "style": "abstract",
+    "description": "Could represent a resource cost, energy generation, or a specific elemental effect like water or ice damage.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Attack",
+      "Resource",
+      "Energy",
+      "Recovery"
+    ]
+  },
+  "flash_1": {
+    "image_path": "/card-resources/elements/Resources/flash_1.png",
+    "category": "Resources",
+    "style": "iconic",
+    "description": "Represents energy cost, a quick action, or a powerful ability. Ideal for cards that consume or generate energy.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Attack",
+      "Resource",
+      "Energy",
+      "Action"
+    ]
+  },
+  "gold_1": {
+    "image_path": "/card-resources/elements/Resources/gold_1.png",
+    "category": "Resources",
+    "style": "Game Icon",
+    "description": "Represents a valuable resource or currency. Can be used to show gold gain, cost, or a specific amount of wealth.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource"
+    ]
+  },
+  "heart_1": {
+    "image_path": "/card-resources/elements/Resources/heart_1.png",
+    "category": "Resources",
+    "style": "symbolic",
+    "description": "This heart icon can represent health points, life, or a recovery effect on a game card. It's a clear indicator of vitality.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Health",
+      "Recovery"
+    ]
+  },
+  "leaf_1": {
+    "image_path": "/card-resources/elements/Resources/leaf_1.png",
+    "category": "Resources",
+    "style": "minimalist icon",
+    "description": "Represents a natural resource or a healing component. Can be used as a token cost or to indicate recovery.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Health",
+      "Resource",
+      "Energy",
+      "Recovery"
+    ]
+  },
+  "metal_1": {
+    "image_path": "/card-resources/elements/Resources/metal_1.png",
+    "category": "Resources",
+    "style": "cartoon",
+    "description": "Represents a valuable resource or currency for purchasing cards or abilities.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource"
+    ]
+  },
+  "planet_1": {
+    "image_path": "/card-resources/elements/Resources/planet_1.png",
+    "category": "Resources",
+    "style": "cartoon",
+    "description": "Represents global influence, a world-spanning effect, or a general world resource. Could be used for cards affecting all players or territories.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Victory",
+      "Resource",
+      "Action"
+    ]
+  },
+  "planet_2": {
+    "image_path": "/card-resources/elements/Resources/planet_2.png",
+    "category": "Resources",
+    "style": "sci-fi",
+    "description": "Represents a unique planet resource or energy source for card abilities. Could be a location or a special token.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource",
+      "Energy",
+      "Victory"
+    ]
+  },
+  "planet_3": {
+    "image_path": "/card-resources/elements/Resources/planet_3.png",
+    "category": "Resources",
+    "style": "sci-fi",
+    "description": "Represents a celestial body or a distant world. Could be used as a resource generator, a location card, or a victory point objective.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource",
+      "Energy",
+      "Victory"
+    ]
+  },
+  "potion_1": {
+    "image_path": "/card-resources/elements/Resources/potion_1.png",
+    "category": "Resources",
+    "style": "fantasy",
+    "description": "Use this potion to restore health, gain energy, or provide a temporary boost to a character or stat.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Health",
+      "Resource",
+      "Energy",
+      "Recovery"
+    ]
+  },
+  "potion_2": {
+    "image_path": "/card-resources/elements/Resources/potion_2.png",
+    "category": "Resources",
+    "style": "cartoon",
+    "description": "This potion can be used to restore health, energy, or provide a resource. It could also represent a magical effect.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Health",
+      "Energy",
+      "Resource",
+      "Recovery"
+    ]
+  },
+  "potion_3": {
+    "image_path": "/card-resources/elements/Resources/potion_3.png",
+    "category": "Resources",
+    "style": "minimalist",
+    "description": "Represents a consumable item or potion for recovery or resource generation.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Health",
+      "Resource",
+      "Energy",
+      "Recovery"
+    ]
+  },
+  "potion_4": {
+    "image_path": "/card-resources/elements/Resources/potion_4.png",
+    "category": "Resources",
+    "style": "fantasy",
+    "description": "A magical potion that can be used to restore health or energy. It could grant a temporary buff or be a consumable resource.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Health",
+      "Resource",
+      "Energy",
+      "Recovery"
+    ]
+  },
+  "stone_1": {
+    "image_path": "/card-resources/elements/Tokens/stone_1.png",
+    "category": "Tokens",
+    "style": "fantasy",
+    "description": "Represents a magical resource or a spell token. Can be used to cast spells or activate abilities.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource",
+      "Energy",
+      "Action",
+      "Defense",
+      "Recovery"
+    ]
+  },
+  "time_1": {
+    "image_path": "/card-resources/elements/Resources/time_1.png",
+    "category": "Resources",
+    "style": "Fantasy",
+    "description": "Manipulate game turns or time-based effects. Could represent a countdown or a turn counter. The empty clock face is ideal for a value.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Action",
+      "Resource",
+      "Recovery"
+    ]
+  },
+  "water_1": {
+    "image_path": "/card-resources/elements/Resources/water_1.png",
+    "category": "Resources",
+    "style": "minimalist",
+    "description": "This image could represent a water resource or energy token. It can be used to pay costs or gain resources.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource",
+      "Energy",
+      "Recovery"
+    ]
+  },
+  "weather_1": {
+    "image_path": "/card-resources/elements/Resources/weather_1.png",
+    "category": "Resources",
+    "style": "Stylized",
+    "description": "Represents a storm, energy, or a negative status effect. Could be a resource cost or a debuff icon.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Attack",
+      "Defense",
+      "Health",
+      "Resource",
+      "Energy",
+      "Action"
+    ]
+  },
+  "weather_2": {
+    "image_path": "/card-resources/elements/Resources/weather_2.png",
+    "category": "Resources",
+    "style": "Cartoon",
+    "description": "Represents a weather change or a day/night cycle. Could be used for a card that alters game conditions or provides a weather-based resource.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource",
+      "Energy",
+      "Action"
+    ]
+  },
+  "weather_3": {
+    "image_path": "/card-resources/elements/Resources/weather_3.png",
+    "category": "Resources",
+    "style": "Cartoon",
+    "description": "Represents a powerful electrical attack or a disruptive weather effect. Could be used for a spell card or an action that deals damage.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Attack",
+      "Energy",
+      "Action"
+    ]
+  },
+  "weather_4": {
+    "image_path": "/card-resources/elements/Resources/weather_4.png",
+    "category": "Resources",
+    "style": "Cartoon",
+    "description": "Represents a source of energy or a new turn. Could grant bonus resources or heal units. Can be used to power abilities or signify a new round.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Health",
+      "Resource",
+      "Energy",
+      "Action",
+      "Recovery"
+    ]
+  },
+  "wine_1": {
+    "image_path": "/card-resources/elements/Resources/wine_1.png",
+    "category": "Resources",
+    "style": "fantasy",
+    "description": "Represents a source of resources or a storage unit. Can be used to gain items, gold, or other valuable commodities in the game.",
+    "brightness": "light",
+    "need_overlay_text": false,
+    "possible_category_list": [
+      "Resource"
+    ]
+  },
+  "wood_1": {
+    "image_path": "/card-resources/elements/Resources/wood_1.png",
+    "category": "Resources",
+    "style": "fantasy",
+    "description": "Represents a resource for building or crafting. Could be a cost or a gain for a card effect.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource"
+    ]
+  },
+  "wood_2": {
+    "image_path": "/card-resources/elements/Resources/wood_2.png",
+    "category": "Resources",
+    "style": "Cartoon",
+    "description": "Represents a basic resource for crafting or building. Can be spent to construct structures or fuel abilities.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource"
+    ]
+  },
+  "add_1_1": {
+    "image_path": "/card-resources/elements/Tokens/add_1_1.png",
+    "category": "Tokens",
+    "style": "Game UI",
+    "description": "Represents an increase of one unit for a game stat or resource. overlayText already set to +1.",
+    "brightness": "dark",
+    "need_overlay_text": false,
+    "possible_category_list": [
+      "Attack",
+      "Defense",
+      "Health",
+      "Victory",
+      "Resource",
+      "Energy",
+      "Action",
+      "Recovery"
+    ]
+  },
+  "add_2_1": {
+    "image_path": "/card-resources/elements/Tokens/add_2_1.png",
+    "category": "Tokens",
+    "style": "digital card game",
+    "description": "Represents gaining 2 of something, like drawing cards or resources. overlayText already set to +2.",
+    "brightness": "dark",
+    "need_overlay_text": false,
+    "possible_category_list": [
+      "Action",
+      "Resource",
+      "Attack",
+      "Defense",
+      "Health",
+      "Energy",
+      "Victory",
+      "Recovery"
+    ]
+  },
+  "add_3_1": {
+    "image_path": "/card-resources/elements/Tokens/add_3_1.png",
+    "category": "Tokens",
+    "style": "Casual Game UI",
+    "description": "Represents drawing 3 cards or gaining +3 of a resource. overlayText already set to +3",
+    "brightness": "dark",
+    "need_overlay_text": false,
+    "possible_category_list": [
+      "Resource",
+      "Energy",
+      "Action"
+    ]
+  },
+  "add_4_1": {
+    "image_path": "/card-resources/elements/Tokens/add_4_1.png",
+    "category": "Tokens",
+    "style": "stylized",
+    "description": "Represents drawing 4 cards or gaining 4 of a resource. overlayText already set to +4.",
+    "brightness": "dark",
+    "need_overlay_text": false,
+    "possible_category_list": [
+      "Action",
+      "Resource",
+      "Energy"
+    ]
+  },
+  "add_5_1": {
+    "image_path": "/card-resources/elements/Tokens/add_5_1.png",
+    "category": "Tokens",
+    "style": "Casual Game UI",
+    "description": "Represents drawing 5 additional cards or gaining 5 card-related resources. overlayText already set to +5.",
+    "brightness": "dark",
+    "need_overlay_text": false,
+    "possible_category_list": [
+      "Resource",
+      "Action"
+    ]
+  },
+  "broke_1": {
+    "image_path": "/card-resources/elements/Tokens/broke_1.png",
+    "category": "Tokens",
+    "style": "Fantasy",
+    "description": "Represents gaining a valuable resource or breaking free to acquire wealth. Can be used for resource generation or cost.",
+    "brightness": "light",
+    "need_overlay_text": false,
+    "possible_category_list": [
+      "Resource"
+    ]
+  },
+  "bronze_coin_1": {
+    "image_path": "/card-resources/elements/Tokens/bronze_coin_1.png",
+    "category": "Tokens",
+    "style": "Game token",
+    "description": "A blank token for representing resources, costs, or points in a card game. Requires an overlay text for its value.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource",
+      "Energy",
+      "Victory"
+    ]
+  },
+  "bronze_coin_2": {
+    "image_path": "/card-resources/elements/Tokens/bronze_coin_2.png",
+    "category": "Tokens",
+    "style": "Fantasy",
+    "description": "A generic wooden token, perfect for representing resources, counters, or a placeholder value on a game card.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource",
+      "Victory",
+      "Energy",
+      "Health"
+    ]
+  },
+  "color_coin_1": {
+    "image_path": "/card-resources/elements/Tokens/color_coin_1.png",
+    "category": "Tokens",
+    "style": "game UI",
+    "description": "This token can be used to represent a resource, cost, or special currency in a card game. It requires an overlay text for its value.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource",
+      "Energy",
+      "Victory"
+    ]
+  },
+  "disco_ball_1": {
+    "image_path": "/card-resources/elements/Tokens/disco_ball_1.png",
+    "category": "Tokens",
+    "style": "Party",
+    "description": "Represents a special event, bonus, or wild card. The central circle is ideal for displaying a value or symbol.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Victory",
+      "Resource",
+      "Energy",
+      "Action"
+    ]
+  },
+  "disco_ball_color_1": {
+    "image_path": "/card-resources/elements/Tokens/disco_ball_color_1.png",
+    "category": "Tokens",
+    "style": "Stylized",
+    "description": "This red orb can represent a resource, energy, or attack value. The central circle is ideal for an overlay text.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Attack",
+      "Defense",
+      "Health",
+      "Resource",
+      "Energy"
+    ]
+  },
+  "gold_coin_1": {
+    "image_path": "/card-resources/elements/Tokens/gold_coin_1.png",
+    "category": "Tokens",
+    "style": "fantasy",
+    "description": "Represents a generic resource or currency token. Can be used for costs or rewards in a card game.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource",
+      "Energy"
+    ]
+  },
+  "gold_coin_2": {
+    "image_path": "/card-resources/elements/Tokens/gold_coin_2.png",
+    "category": "Tokens",
+    "style": "medieval",
+    "description": "This blank token can be used to represent a resource, cost, or counter in a card game. It is ideal for displaying a numerical value.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Attack",
+      "Defense",
+      "Health",
+      "Victory",
+      "Resource",
+      "Energy",
+      "Action",
+      "Recovery"
+    ]
+  },
+  "gold_coin_3": {
+    "image_path": "/card-resources/elements/Tokens/gold_coin_3.png",
+    "category": "Tokens",
+    "style": "sci-fi",
+    "description": "A golden token used to represent a resource or currency in a sci-fi themed game.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource",
+      "Energy",
+      "Victory"
+    ]
+  },
+  "gold_coin_4": {
+    "image_path": "/card-resources/elements/Tokens/gold_coin_4.png",
+    "category": "Tokens",
+    "style": "sci-fi",
+    "description": "Can be used as a generic resource token or currency. Needs a value to indicate quantity or cost.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource",
+      "Energy",
+      "Victory",
+      "Action"
+    ]
+  },
+  "gold_coin_5": {
+    "image_path": "/card-resources/elements/Tokens/gold_coin_5.png",
+    "category": "Tokens",
+    "style": "sci-fi",
+    "description": "A golden hexagonal token with intricate patterns, suitable for representing a resource or energy cost. The central circle is ideal for a numerical value.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource",
+      "Energy",
+      "Action",
+      "Victory"
+    ]
+  },
+  "replay_1": {
+    "image_path": "/card-resources/elements/Tokens/replay_1.png",
+    "category": "Tokens",
+    "style": "sci-fi",
+    "description": "Represents a card action to refresh or replay a game element, or to launch a new effect.",
+    "brightness": "dark",
+    "need_overlay_text": false,
+    "possible_category_list": [
+      "Action",
+      "Recovery"
+    ]
+  },
+  "replay_2": {
+    "image_path": "/card-resources/elements/Tokens/replay_2.png",
+    "category": "Tokens",
+    "style": "fantasy",
+    "description": "Used to indicate a refresh action, such as redrawing cards or resetting a turn. Could also signify replaying an action.",
+    "brightness": "dark",
+    "need_overlay_text": false,
+    "possible_category_list": [
+      "Action"
+    ]
+  },
+  "shield_1": {
+    "image_path": "/card-resources/elements/Tokens/shield_1.png",
+    "category": "Tokens",
+    "style": "Iconic",
+    "description": "This shield icon can be used to represent defense points or a protective buff on a game card. It is a blank shield, ready for a value.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Defense",
+      "Health",
+      "Recovery"
+    ]
+  },
+  "shield_2": {
+    "image_path": "/card-resources/elements/Tokens/shield_2.png",
+    "category": "Tokens",
+    "style": "Fantasy",
+    "description": "Represents defense value or a defensive ability card. Can be used to display a character's shield strength.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Defense"
+    ]
+  },
+  "shield_3": {
+    "image_path": "/card-resources/elements/Tokens/shield_3.png",
+    "category": "Tokens",
+    "style": "fantasy",
+    "description": "This golden shield can be used to display defense points, a resource cost, or a health value on a game card. It is a blank emblem.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Defense",
+      "Resource",
+      "Health"
+    ]
+  },
+  "shield_4": {
+    "image_path": "/card-resources/elements/Tokens/shield_4.png",
+    "category": "Tokens",
+    "style": "fantasy",
+    "description": "Represents a defensive ability or a shield buff. Could be a resource that grants protection or energy for defensive actions.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Defense",
+      "Resource",
+      "Energy",
+      "Health"
+    ]
+  },
+  "silver_coin_1": {
+    "image_path": "/card-resources/elements/Tokens/silver_coin_1.png",
+    "category": "Tokens",
+    "style": "modern UI",
+    "description": "Represents an adjustable setting or variable resource cost. Players can turn the dial to set a value.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Attack",
+      "Defense",
+      "Health",
+      "Resource",
+      "Energy",
+      "Action",
+      "Recovery"
+    ]
+  },
+  "silver_coin_2": {
+    "image_path": "/card-resources/elements/Tokens/silver_coin_2.png",
+    "category": "Tokens",
+    "style": "sci-fi",
+    "description": "This futuristic disc can represent a generic resource, energy, or a token cost. Its central area is ideal for displaying a numerical value or symbol.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource",
+      "Energy",
+      "Attack",
+      "Defense",
+      "Health",
+      "Action"
+    ]
+  },
+  "silver_coin_3": {
+    "image_path": "/card-resources/elements/Tokens/silver_coin_3.png",
+    "category": "Tokens",
+    "style": "fantasy",
+    "description": "This token can be used to represent a resource, cost, or value in a card game. It is designed to have a number or symbol placed in its center.",
+    "brightness": "light",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource",
+      "Energy",
+      "Attack",
+      "Defense",
+      "Health",
+      "Victory"
+    ]
+  },
+  "skip_1": {
+    "image_path": "/card-resources/elements/Tokens/skip_1.png",
+    "category": "Tokens",
+    "style": "game UI",
+    "description": "Prevents an action or blocks an effect. Can be used to disable an opponent's card or skip a phase.",
+    "brightness": "dark",
+    "need_overlay_text": false,
+    "possible_category_list": [
+      "Defense",
+      "Action"
+    ]
+  },
+  "skip_2": {
+    "image_path": "/card-resources/elements/Tokens/skip_2.png",
+    "category": "Tokens",
+    "style": "game UI",
+    "description": "Used to indicate a blocked action, disabled ability, or a forbidden effect. Represents a 'no' or 'stop' state for a card's function.",
+    "brightness": "dark",
+    "need_overlay_text": false,
+    "possible_category_list": [
+      "Attack",
+      "Defense",
+      "Resource",
+      "Energy",
+      "Action",
+      "Recovery"
+    ]
+  },
+  "spaceship_1": {
+    "image_path": "/card-resources/elements/Tokens/spaceship_1.png",
+    "category": "Tokens",
+    "style": "sci-fi",
+    "description": "Represents launching a ship or a special ability. Could be used as a resource cost or an action trigger.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Action",
+      "Energy",
+      "Resource"
+    ]
+  },
+  "space_coin_1": {
+    "image_path": "/card-resources/elements/Tokens/space_coin_1.png",
+    "category": "Tokens",
+    "style": "sci-fi",
+    "description": "This glowing, futuristic frame can be used to display a token cost, resource value, or an icon for an action. The central dark area is perfect for an overlay text or symbol.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource",
+      "Energy",
+      "Action"
+    ]
+  },
+  "space_coin_2": {
+    "image_path": "/card-resources/elements/Tokens/space_coin_2.png",
+    "category": "Tokens",
+    "style": "sci-fi",
+    "description": "This futuristic frame can be used to display a token cost, energy value, or a special action icon. It's a placeholder for dynamic game elements.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Attack",
+      "Defense",
+      "Health",
+      "Victory",
+      "Resource",
+      "Energy",
+      "Action"
+    ]
+  },
+  "space_coin_3": {
+    "image_path": "/card-resources/elements/Tokens/space_coin_3.png",
+    "category": "Tokens",
+    "style": "sci-fi",
+    "description": "A futuristic token representing a resource or energy cost. Can be used to pay for card abilities or actions.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource",
+      "Energy",
+      "Action"
+    ]
+  },
+  "space_coin_4": {
+    "image_path": "/card-resources/elements/Tokens/space_coin_4.png",
+    "category": "Tokens",
+    "style": "sci-fi",
+    "description": "Represents a unit of energy or a resource cost for card activation.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource",
+      "Energy"
+    ]
+  },
+  "space_token_1": {
+    "image_path": "/card-resources/elements/Tokens/space_token_1.png",
+    "category": "Tokens",
+    "style": "sci-fi",
+    "description": "This cosmic frame can be used for a special token, resource, or energy cost. The central void is ideal for displaying a value or icon.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Resource",
+      "Energy",
+      "Action",
+      "Victory"
+    ]
+  },
+  "wax_seal_1": {
+    "image_path": "/card-resources/elements/Tokens/wax_seal_1.png",
+    "category": "Tokens",
+    "style": "medieval",
+    "description": "This wax seal can be used to represent a sealed action, a quest objective, or a special token that needs to be broken or revealed. It is a placeholder for an important game element.",
+    "brightness": "dark",
+    "need_overlay_text": true,
+    "possible_category_list": [
+      "Action",
+      "Resource",
+      "Victory",
+      "Defense",
+      "Attack",
+      "Energy"
+    ]
+  }
+}
